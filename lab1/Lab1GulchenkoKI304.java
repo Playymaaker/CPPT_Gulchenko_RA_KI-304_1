@@ -3,7 +3,7 @@ import java.util.*;
 
 /**
  * Квадратична матриця n x n
- * у вигляді піскового годинника
+ * у вигляді п1іскового годинника
  */
 public class Lab1GulchenkoKI304 {
 
@@ -42,6 +42,7 @@ public class Lab1GulchenkoKI304 {
                     arr[i][j] = ' ';
                 }
             }
+
         }
 
         System.out.println("\nСформована матриця:");
